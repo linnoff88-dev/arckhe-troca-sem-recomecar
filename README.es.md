@@ -1,6 +1,6 @@
 # Troca sem Recomeçar
 
-[![Troca sem Recomeçar](guia/assets/banner-es.jpg)](https://inematds.github.io/troca-sem-recomecar/guia/es/)
+[![Troca sem Recomeçar](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-troca-sem-recomecar/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Troca sem Recomeçar es un kit gratuito para quienes trabajan con una IA dentro 
 
 ## 📖 Guía de uso
 
-Guía completa (página de inicio y paso a paso): **https://inematds.github.io/troca-sem-recomecar/guia/es/**
+Guía completa (página de inicio y paso a paso): **https://linnoff88-dev.github.io/arckhe-troca-sem-recomecar/guia/es/**
 
 Construir desde cero: [PLAYBOOK.es.md](PLAYBOOK.es.md)
 
@@ -19,11 +19,11 @@ Construir desde cero: [PLAYBOOK.es.md](PLAYBOOK.es.md)
 Abre Claude Code o Codex y pega:
 
 ```
-Lee el repositorio https://github.com/inematds/troca-sem-recomecar (el README y troca.py). Explícame con palabras sencillas qué busca el programa y confirma en el código que solo lee. No instales ni cambies nada hasta que te dé permiso. Cuando te dé permiso, descarga el kit en una carpeta aparte, ejecuta las pruebas y luego ejecuta troca.py en la carpeta de este proyecto. Muéstrame la lista en orden, empezando por lo que más dificulta el cambio de IA. Para cada punto, dime qué cambiarías y por qué, y espera mi aprobación antes de editar. Si dos reglas parecidas tienen alguna diferencia, pregúntame cuál se debe aplicar. Al final, vuelve a ejecutar el programa y muéstrame qué queda por corregir.
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-troca-sem-recomecar (el README y troca.py). Explícame con palabras sencillas qué busca el programa y confirma en el código que solo lee. No instales ni cambies nada hasta que te dé permiso. Cuando te dé permiso, descarga el kit en una carpeta aparte, ejecuta las pruebas y luego ejecuta troca.py en la carpeta de este proyecto. Muéstrame la lista en orden, empezando por lo que más dificulta el cambio de IA. Para cada punto, dime qué cambiarías y por qué, y espera mi aprobación antes de editar. Si dos reglas parecidas tienen alguna diferencia, pregúntame cuál se debe aplicar. Al final, vuelve a ejecutar el programa y muéstrame qué queda por corregir.
 ```
 
-**¿Solo quieres entender cómo funciona, sin instalar nada?** Lee la [guía](https://inematds.github.io/troca-sem-recomecar/guia/es/).
-**¿Dónde puedes descargarlo?** No hay instalador. El repositorio está en https://github.com/inematds/troca-sem-recomecar.
+**¿Solo quieres entender cómo funciona, sin instalar nada?** Lee la [guía](https://linnoff88-dev.github.io/arckhe-troca-sem-recomecar/guia/es/).
+**¿Dónde puedes descargarlo?** No hay instalador. El repositorio está en https://github.com/linnoff88-dev/arckhe-troca-sem-recomecar.
 
 ---
 
@@ -32,7 +32,7 @@ Lee el repositorio https://github.com/inematds/troca-sem-recomecar (el README y 
 Necesitas **Python 3.8 o una versión más reciente**. El programa solo usa la biblioteca estándar y funciona en tu equipo, sin internet y sin IA.
 
 ```bash
-git clone https://github.com/inematds/troca-sem-recomecar.git
+git clone https://github.com/linnoff88-dev/arckhe-troca-sem-recomecar.git
 cd troca-sem-recomecar
 python3 -m unittest discover -s tests
 ```
@@ -77,4 +77,4 @@ El código de salida 0 indica que nada ata la carpeta a una sola IA. El 1 indica
 
 ## Licencia
 
-MIT. Contenido abierto y gratuito de [INEMA.CLUB](https://inema.club).
+MIT. Contenido abierto y gratuito de [ARCKHÉ AI](https://arckhe).

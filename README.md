@@ -1,6 +1,6 @@
 # Troca sem Recomeçar
 
-[![Troca sem Recomeçar](guia/assets/banner.jpg)](https://inematds.github.io/troca-sem-recomecar/guia/)
+[![Troca sem Recomeçar](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-troca-sem-recomecar/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ O Troca sem Recomeçar é um kit gratuito para quem trabalha com uma IA dentro d
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/troca-sem-recomecar/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-troca-sem-recomecar/guia/**
 
 Construir do zero: [PLAYBOOK.md](PLAYBOOK.md)
 
@@ -19,11 +19,11 @@ Construir do zero: [PLAYBOOK.md](PLAYBOOK.md)
 Abra o Claude Code ou o Codex e cole:
 
 ```
-Leia o repositório https://github.com/inematds/troca-sem-recomecar (o README e o troca.py). Me explique em linguagem simples o que ele procura e confirme no código que ele só lê. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe o kit numa pasta separada, rode os testes e depois rode o troca.py na pasta deste projeto. Me mostre a lista em ordem, começando pelo que mais atrapalha a troca de IA. Para cada item, diga o que você mudaria e por quê, e espere a minha aprovação antes de editar. Se duas regras parecidas tiverem diferença, me pergunte qual vale. No fim, rode de novo e me mostre o que sobrou.
+Leia o repositório https://github.com/linnoff88-dev/arckhe-troca-sem-recomecar (o README e o troca.py). Me explique em linguagem simples o que ele procura e confirme no código que ele só lê. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe o kit numa pasta separada, rode os testes e depois rode o troca.py na pasta deste projeto. Me mostre a lista em ordem, começando pelo que mais atrapalha a troca de IA. Para cada item, diga o que você mudaria e por quê, e espere a minha aprovação antes de editar. Se duas regras parecidas tiverem diferença, me pergunte qual vale. No fim, rode de novo e me mostre o que sobrou.
 ```
 
-**Quer só entender, sem instalar?** Leia o [guia](https://inematds.github.io/troca-sem-recomecar/guia/).
-**Onde baixar?** Não há instalador. O repositório é https://github.com/inematds/troca-sem-recomecar.
+**Quer só entender, sem instalar?** Leia o [guia](https://linnoff88-dev.github.io/arckhe-troca-sem-recomecar/guia/).
+**Onde baixar?** Não há instalador. O repositório é https://github.com/linnoff88-dev/arckhe-troca-sem-recomecar.
 
 ---
 
@@ -32,7 +32,7 @@ Leia o repositório https://github.com/inematds/troca-sem-recomecar (o README e 
 Pré-requisito: **Python 3.8 ou mais novo**, só com a biblioteca padrão. Roda local, sem internet e sem IA.
 
 ```bash
-git clone https://github.com/inematds/troca-sem-recomecar.git
+git clone https://github.com/linnoff88-dev/arckhe-troca-sem-recomecar.git
 cd troca-sem-recomecar
 python3 -m unittest discover -s tests
 ```
@@ -75,4 +75,4 @@ Saída 0: nada prende a pasta. Saída 1: há o que arrumar. Saída 2: erro de us
 
 ## Licença
 
-MIT. Conteúdo aberto e gratuito do [INEMA.CLUB](https://inema.club).
+MIT. Conteúdo aberto e gratuito do [ARCKHÉ AI](https://github.com/linnoff88-dev/arckhe-troca-sem-recomecar).

@@ -1,6 +1,6 @@
 # Troca sem Recomeçar
 
-[![Troca sem Recomeçar](guia/assets/banner-en.jpg)](https://inematds.github.io/troca-sem-recomecar/guia/en/)
+[![Troca sem Recomeçar](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-troca-sem-recomecar/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Troca sem Recomeçar is a free kit for anyone who uses an AI tool like Claude Co
 
 ## 📖 User guide
 
-The full guide includes a landing page and step-by-step instructions. **https://inematds.github.io/troca-sem-recomecar/guia/en/**
+The full guide includes a landing page and step-by-step instructions. **https://linnoff88-dev.github.io/arckhe-troca-sem-recomecar/guia/en/**
 
 To build it from scratch, see [PLAYBOOK.en.md](PLAYBOOK.en.md).
 
@@ -19,11 +19,11 @@ To build it from scratch, see [PLAYBOOK.en.md](PLAYBOOK.en.md).
 Open Claude Code or Codex and paste the following.
 
 ```
-Read the repository at https://github.com/inematds/troca-sem-recomecar, including the README and troca.py. Explain in simple language what it looks for and check the code to confirm that it only reads files. Wait for my approval before installing or changing anything. Once I approve, download the kit into a separate folder, run the tests, and then run troca.py on this project's folder. Show me the list in order, starting with what makes it hardest to switch AI tools. For each item, tell me what you would change and why, and wait for my approval before editing. If two similar rules differ, ask me which one to follow. At the end, run it again and show me what’s left.
+Read the repository at https://github.com/linnoff88-dev/arckhe-troca-sem-recomecar, including the README and troca.py. Explain in simple language what it looks for and check the code to confirm that it only reads files. Wait for my approval before installing or changing anything. Once I approve, download the kit into a separate folder, run the tests, and then run troca.py on this project's folder. Show me the list in order, starting with what makes it hardest to switch AI tools. For each item, tell me what you would change and why, and wait for my approval before editing. If two similar rules differ, ask me which one to follow. At the end, run it again and show me what’s left.
 ```
 
-**Just want to see how it works without installing it?** Read the [guide](https://inematds.github.io/troca-sem-recomecar/guia/en/).
-**Where can you download it?** You can get it directly from the repository at https://github.com/inematds/troca-sem-recomecar. There’s no installer.
+**Just want to see how it works without installing it?** Read the [guide](https://linnoff88-dev.github.io/arckhe-troca-sem-recomecar/guia/en/).
+**Where can you download it?** You can get it directly from the repository at https://github.com/linnoff88-dev/arckhe-troca-sem-recomecar. There’s no installer.
 
 ---
 
@@ -32,7 +32,7 @@ Read the repository at https://github.com/inematds/troca-sem-recomecar, includin
 You need **Python 3.8 or later** and only the standard library. The program runs locally without internet access or AI.
 
 ```bash
-git clone https://github.com/inematds/troca-sem-recomecar.git
+git clone https://github.com/linnoff88-dev/arckhe-troca-sem-recomecar.git
 cd troca-sem-recomecar
 python3 -m unittest discover -s tests
 ```
@@ -77,4 +77,4 @@ Exit code 0 means the program found nothing tying the folder to one AI tool. Exi
 
 ## License
 
-MIT. Free and open content from [INEMA.CLUB](https://inema.club).
+MIT. Free and open content from [ARCKHÉ AI](https://arckhe).
